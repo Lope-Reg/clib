@@ -1,0 +1,7 @@
+[2026-06-12 16:48:42] [INFO ] example.c:17 main: clog initialized, output to logs/app.log
+[2026-06-12 16:48:42] [DEBUG] example.c:20 main: this is a debug message, x=42
+[2026-06-12 16:48:42] [INFO ] example.c:21 main: server started on port 8080
+[2026-06-12 16:48:42] [WARN ] example.c:22 main: disk usage at 85%
+[2026-06-12 16:48:42] [ERROR] example.c:23 main: failed to connect to db: timeout
+[2026-06-12 16:48:42] [FATAL] example.c:24 main: out of memory!
+[2026-06-12 16:48:42] [WARN ] example.c:30 main: this WILL appear
